@@ -1,0 +1,15 @@
+[project]
+name = "openai-agent-sdk"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "agents-extensions>=0.0.1",
+    "dotenv>=0.9.9",
+    "graphviz>=0.21",
+    "msal>=1.37.0",
+    "openai>=2.44.0",
+    "openai-agents>=0.17.7",
+    "requests>=2.34.2",
+]
